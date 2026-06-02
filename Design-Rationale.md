@@ -42,9 +42,9 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 
 | # | Functionaliteit | Beschrijving |
 |---|-----------------|--------------|
-| 1 | Navigatieplanner | Route plannen van A naar B op basis van toegankelijkheidsbehoeften |
-| 2 | Zoekfunctie | Zoeken op adres of locatienaam als vertrek- en aankomstpunt |
-| 3 | Toegankelijkheidsprofielen | Instellen van persoonlijke behoeften (rolstoel, rollator, visueel) |
+| 1 | Zoekfunctie | Zoeken op adres of locatienaam als vertrek- en aankomstpunt |
+| 2 | Toegankelijkheidsprofielen | Instellen van persoonlijke behoeften (rolstoel, rollator, visueel) |
+| 3 | Profiel| De gebruikers informatie wordt opgeslagen nadat deze is ingesteld |
 | 4 | Betrouwbare data | De opgehaalde data is correct, actueel en bruikbaar |
 | 5 | Huisstijl gemeente | Volgt de visuele identiteit en kernwaarden van Gemeente Amsterdam |
 

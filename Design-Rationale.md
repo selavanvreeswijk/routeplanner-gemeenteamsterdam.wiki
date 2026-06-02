@@ -1,22 +1,42 @@
-Wij ( Sela, Luna Jay, Louise en Xavannah) gaan aan de slag met het maken van een toegankelijke routeplanner voor de mensen met een lichamelijke beperking.  
-## De opdracht
+**Team:** Sela, Luna Jay, Louise en Xavannah.<br>
+**Opdrachtgever:** Gemeente Amsterdam<br>
+**Coach:** Victor <br>
+**Datum:** 18 Mei t/m 19 Juni 2026<br>
 
-### Debriefing
+## Debriefing
 
-De Gemeente Amsterdam wil Amsterdam toegankelijker maken voor mensen met een lichamelijke beperking. Veel inwoners met een fysieke beperking ondervinden dagelijks problemen bij het navigeren door de stad: obstakels, ontbrekende oprijplaten, ongelijkmatige bestrating of drempels maken routes onbruikbaar.
+### Opdrachtgever
 
-De gemeente beschikt over een grote hoeveelheid data over de fysieke toegankelijkheid van de stad en wil deze data inzetten om inwoners te ondersteunen. Het doel is een online routeplanningsplatform te ontwikkelen waarmee gebruikers zelfstandig een toegankelijke route kunnen plannen, afgestemd op hun specifieke behoeften.
+Gemeente Amsterdam wil de stad toegankelijker maken voor inwoners met een lichamelijke beperking.
 
-### Doelstelling
+### Aanleiding
 
-Het eindproduct is een online tool waarmee gebruikers live een route kunnen plannen op basis van hun persoonlijke toegankelijkheidsbehoeften. Het platform helpt mensen met een fysieke beperking om zich zelfstandig en veilig door Amsterdam te navigeren.
+Mensen met een beperking weten vaak niet welke plekken in Amsterdam toegankelijk voor hen zijn. Er is geen centraal overzicht waar zij snel en eenvoudig kunnen opzoeken of een locatie aansluit bij hun specifieke behoeften.
 
-**Subdoelen:**
+### Opdracht
 
-* Gemeentelijke toegankelijkheidsdata bruikbaar maken voor eindgebruikers
-* Gebruikers in staat stellen persoonlijke behoeften in te stellen
-* Een onderhoudbaar platform bouwen dat data kan delen met externe partijen (bijv. Google)
-* Voldoen aan WCAG 2.1 niveau AA
+Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zien welke plekken in de stad toegankelijk zijn waar ze kunnen filteren op hun fysieke beperking.
+
+### Randvoorwaarden
+
+* Voldoen aan WCAG 2.1 niveau AA 
+* Volgen van de huisstijl van Gemeente Amsterdam
+* Platform moet onderhoudbaar zijn
+
+## Probleemdefinitie
+> _"Hoe kunnen mensen met een beperking snel en eenvoudig ontdekken welke plekken in Amsterdam toegankelijk zijn voor hen?"_
+
+### Deelproblemen
+
+* Er is geen centraal overzicht van toegankelijke locaties in Amsterdam
+* Toegankelijkheid verschilt per persoon (Visueel, lichamelijk etc.)
+* Informatie over toegankelijkheid is onvolledig en moeilijk te vinden
+
+## Oplossing
+
+### Concept
+
+Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen filteren welke locaties in Amsterdam toegankelijk zijn voor hen. Per locatie is direct te zien of ze toegankelijk zijn voor de gebruiker.
 
 ### Functionaliteiten
 
@@ -29,11 +49,22 @@ Het eindproduct is een online tool waarmee gebruikers live een route kunnen plan
 | 5 | Huisstijl gemeente | Volgt de visuele identiteit en kernwaarden van Gemeente Amsterdam |
 
 
-## Probleemstelling
- 
+## Ontwerpkeuzes
+
+- Kleurgebruik (probeer rekening te houden met hoge contrasten voor de doelgroep ) 
+- Typografie ( lettergrotes etc. ) 
+- Navigatiestructuur ( waar we rekening houden met de gebruiker hierin) 
+- Componenten ( leg uit hoe we in de componenten hebben toegepast en waarom we voor deze structuur hebben gekozen zoals dat we bepaalde dingen kunnen hergebruike etc.  ) 
+
+## Verantwoording van de code 
+
+- Technische keuzes
+- Codestructuur
+- Interessante/complexe onderdelen
 
 ## Bronnen 
 
 * Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
 * Web Content Accessibility Guidelines (WCAG) 2.1 - https://www.w3.org/TR/WCAG21/
 * Huisstijl Gemeente Amsterdam - https://www.amsterdam.nl/stijlweb/?vkurl=huisstijl
+* AANVULLENDE BRONNEN NOG TE MELDEN

@@ -49,7 +49,17 @@ Tijdens de meeting hebben we het oorspronkelijke doel van het project. Verder is
 - Wat hebben we gemaakt?
 - Hoe is het verlopen?
 - Hoe werken we samen?
--
+
+### Prototype 
+
+**Concepten**
+
+Als eerste concept hebben we allemaal een eigen iteratie van het idee gemaakt zodat we deze daarna kunnen samenvoegen. Hier kwamen de volgende prototypes uit: 
+
+<img width="712" height="525" alt="Screenshot 2026-06-02 at 11 39 56" src="https://github.com/user-attachments/assets/0520fe16-692d-4aa8-9483-35baa5b1877f" />
+
+### Gesprek met Opdrachtegever
+ 
 
 ## Bronnen 
 

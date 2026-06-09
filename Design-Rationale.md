@@ -68,53 +68,65 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ### Concept 1
 
-Voor het eerste concept zijn we aan de slag met onze route planner. Wij kregen als opdracht om een live route planner te maken voor amsterdam voor inwoners van Amsterdam die toegankelijk Heid beter te maken en mensen die meen lichamelijke beperking hebben. We begonnen met een live route planner. 
+Voor het eerste concept zijn we aan de slag gegaan met onze routeplanner. Wij kregen als opdracht om een live routeplanner te maken voor Amsterdam, voor inwoners van Amsterdam om de toegankelijkheid te verbeteren voor mensen met een lichamelijke beperking. We begonnen met een live routeplanner.
 
-<img width="851" height="838" alt="1e-concept" src="https://github.com/user-attachments/assets/c06219d7-a273-4601-bc73-1795630f222f" />
-
+![1e-concept](https://github.com/user-attachments/assets/c06219d7-a273-4601-bc73-1795630f222f)
 
 ### Features in concept 1
 
-Wat hier belangrijk was is dat we een vanaf locatie hadden en een naar bestemming locatie hadden. Zodat de gebruiker de live router planner kon. De gebruiker kon kiezen wat voor beperking hij of zij had. Daarna komt de gebruiker op de detail pagina en ziet de live route in een map, en de text daar onder met de route van de locatie uit geschreven of in de map
-<img width="328" height="163" alt="1e-concept-vanaf-naar-feature" src="https://github.com/user-attachments/assets/83ab07bc-e357-4b7a-b527-72634304d152" />
-<img width="323" height="313" alt="1e-route-text-feature" src="https://github.com/user-attachments/assets/fe36495b-34d4-4e08-94fe-f481bfd88390" />
+Wat hier belangrijk was, is dat we een vertreklocatie en een bestemmingslocatie hadden, zodat de gebruiker de live routeplanner kon gebruiken. De gebruiker kon kiezen welke beperking hij of zij had. Daarna komt de gebruiker op de detailpagina en ziet de live route op een kaart, met daaronder de route van de locatie uitgeschreven of weergegeven op de kaart.
+
+![1e-concept-vanaf-naar-feature](https://github.com/user-attachments/assets/83ab07bc-e357-4b7a-b527-72634304d152)
+![1e-route-text-feature](https://github.com/user-attachments/assets/fe36495b-34d4-4e08-94fe-f481bfd88390)
+
+---
 
 ### Concept 2
 
-Na ons concept te hebben uitgelegd hebben we een meeting gehad met de opdracht gever en dit was eigenlijk niet het plan. Ze wilde dat we meer richting de atlas opdracht gingen. Dus dit moesten we nu allemaal opschonen. De Sommige dingen van onze website konden we houden, maar de "live" functie moet er uit. Maar de map konden we houden. We hoefde geen live route meer te maken maar een website waar je de locatie kan zoeken en daar alle toegankelijkheid kan zien van die locatie. 
-<img width="719" height="701" alt="2e-concept" src="https://github.com/user-attachments/assets/1409551f-7fcb-45ce-8583-b5059d67d795" />
+Na het uitleggen van ons concept hadden we een meeting met de opdrachtgever, en dat bleek eigenlijk niet het plan te zijn. Ze wilden dat we meer richting de atlasopdracht gingen. Dus dit moesten we nu bijstellen. Sommige dingen van onze website konden we houden, maar de "live" functie moest eruit. De kaart konden we wel houden. We hoefden geen live route meer te maken, maar een website waar je een locatie kunt zoeken en daar alle toegankelijkheidsinformatie van die locatie kunt zien.
+
+![2e-concept](https://github.com/user-attachments/assets/1409551f-7fcb-45ce-8583-b5059d67d795)
 
 ### Features in concept 2
 
-Dingen die we tot nu toe hadden toegevoegd voor onze atlas versie. Was de KM stand, de toeganeklijkheids dot en de de toegangekijkheids label met hoeveel procent hij toeangeklijk is voor de gebruiker. Daarvoor hadden we de kleuren rood oranje en groen. Groen voor boven de 60% toegankelijk en rood onder de 30 en 40 50 is oranje. 
-<img width="731" height="355" alt="2e-locationcard-feature" src="https://github.com/user-attachments/assets/aba3d0a1-98e7-4ea0-9088-14575e20a87a" />
+Wat we tot nu toe hadden toegevoegd voor onze atlasversie: de afstandsindicator, de toegankelijkheidsdot en het toegankelijkheidslabel met het percentage van hoe toegankelijk de locatie is voor de gebruiker. Daarvoor gebruikten we de kleuren rood, oranje en groen. Groen voor boven de 60% toegankelijk, rood onder de 30%, en 40–50% is oranje.
 
-Ook hebben we op de home pagina de opties om de kiezen voor de filters dus voor welke beperking je hebt. Dus bijvoorbeeld voor rollator en of visueel en dat kan je dan kiezen. Ook kan je kiezen tussen en lijst weergaven of 
-liever op de map wilt kijken. 
-<img width="619" height="205" alt="2e-display filter-feature" src="https://github.com/user-attachments/assets/24f83bc0-54b4-4cd7-81f8-985c04e8d148" />
+![2e-locationcard-feature](https://github.com/user-attachments/assets/aba3d0a1-98e7-4ea0-9088-14575e20a87a)
 
-Op de detail pagina hebben we duidelijk de locatie van de gebruiker. Daarbij willen we de map tonen waar het precies staat met een pinnentje en de toegankelijkheid details, bijvoorbeeld of er een lift aanwezig is of een rolstoel toilet. Praktische informatie is ook belangrijk zoals telefoon nummer en openingstijden tijden. 
+Ook hebben we op de homepagina de opties om te kiezen voor filters, dus voor welke beperking je hebt — bijvoorbeeld rollator of visueel. Ook kun je kiezen tussen een lijstweergave of de kaartweergave.
 
-<img width="313" height="335" alt="2e-detailpage-feature" src="https://github.com/user-attachments/assets/4e07c2b2-07e8-450d-9537-005b568d688f" />
+![2e-display filter-feature](https://github.com/user-attachments/assets/24f83bc0-54b4-4cd7-81f8-985c04e8d148)
+
+Op de detailpagina tonen we duidelijk de locatie van de gebruiker. Daarbij willen we de kaart tonen met een pin waar de locatie precies staat, en de toegankelijkheidsdetails, zoals of er een lift aanwezig is of een rolstoeltoilet. Praktische informatie is ook belangrijk, zoals een telefoonnummer en openingstijden.
+
+![2e-detailpage-feature](https://github.com/user-attachments/assets/4e07c2b2-07e8-450d-9537-005b568d688f)
+
+---
 
 ### Concept 3
 
-Op het laatste concept kregen we wat feedback. Namelijk dat dat de badges en de dots niet van toepassing zijn. En dat het eigenlijk een beetje onnodige is in informatie en onbetrouwbaar want het kan voor iemand met een rolstoel kan het beter toegankelijk zijn dan voor iemand die blind is en dan geeft hij de procenten voor aan de persoon die blind is maar iemand met een rolstoel heeft er niks aan. Dus dat is een lastige oplossing om op te lossen als we niet weten hoe. Daarmee zijn we met een oplossing gekomen door Sanne. Wat nou als je de icoontjes gebruikt om daar neer te zetten zodat je kan zien voor welke hij toegankelijk is. Stel je selecteert je beperking als rolstoel gebruiker. Dan filtert hij op rolstoel gebruiker maar dan zie je ook dat hij bijvoorbeeld ook toegankelijk is voor iemand die blind is. Ook moesten we ons meer focussen op responsiveness. Dat hebben we weten te fixen. En ook vroeg onze opdracht gever om een soort onboarding te maken (een soort profiel) voor in het begin zodat je je keuzen van je beperking al kan invullen. zodat hij word opgeslagen in de website als local storage. Dus dan hoeft de gebruiker niet op nieuw elke keer in te vullen wat zijn of haar beperking is.
-<img width="6400" height="6896" alt="3e-concept" src="https://github.com/user-attachments/assets/5e9a4c0b-660d-4e9a-b3ae-187b22a3a92a" />
+Bij het laatste concept kregen we wat feedback. Namelijk dat de badges en de dots niet van toepassing zijn — het is eigenlijk onnodige en onbetrouwbare informatie, want een locatie kan voor iemand met een rolstoel beter toegankelijk zijn dan voor iemand die blind is. De percentages zijn dan niet relevant voor de juiste persoon. Dat is een lastig probleem om op te lossen als je niet weet voor wie je het toont.
 
+Sanne kwam met een oplossing: wat als je icoontjes gebruikt om te laten zien voor welke beperkingen de locatie toegankelijk is? Stel je selecteert rolstoelgebruiker als beperking — dan filtert hij op rolstoelgebruikers, maar je ziet ook dat de locatie bijvoorbeeld toegankelijk is voor iemand die blind is.
+
+Ook moesten we ons meer focussen op responsiveness, wat we hebben weten op te lossen. Daarnaast vroeg de opdrachtgever om een soort onboarding (een profiel) aan het begin, zodat je je beperking al kunt invullen en dit wordt opgeslagen als local storage. Zo hoeft de gebruiker niet elke keer opnieuw in te vullen wat zijn of haar beperking is.
+
+![3e-concept](https://github.com/user-attachments/assets/5e9a4c0b-660d-4e9a-b3ae-187b22a3a92a)
 
 ### Features in concept 3
 
- We hebben veel nieuwe features toegevoegd. Zoals de icoontjes die dus zijn toegevoegd, die hebben we toegevoegd in kleurtjes die bij de beperkingen horen. Een print, Bel en deel optie van de locatie hebben we toegevoegd voor de gebruikers. we hebben de informatie van de locatie toegevoegd in informatie dat we weten en informatie dat onbekend is. Het onbekende informatie hebben we in het grijs "disabled"  Ook wilde de opdracht gever dat we categorien gingen toevoegen, en subcategorieën. Die hebben we ook toegevoegd.
-<img width="356" height="202" alt="3e-bel:deel-feature" src="https://github.com/user-attachments/assets/de7fe8de-dd07-41b4-b3b9-2fde3f8165d3" />
-<img width="370" height="309" alt="3e-locationcard-feature" src="https://github.com/user-attachments/assets/ace1baa6-08c0-437f-860a-fa15d22e66ad" />
+We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleuren die bij de beperkingen horen. Een print-, bel- en deeloptie voor de locatie zijn toegevoegd voor de gebruikers. We hebben de locatie-informatie uitgebreid met bekende én onbekende informatie — de onbekende informatie wordt grijs weergegeven als "disabled". Ook wilde de opdrachtgever categorieën en subcategorieën toevoegen, wat we hebben gedaan.
 
-<img width="347" height="332" alt="3e-onbekende-informatie-feature" src="https://github.com/user-attachments/assets/e435f269-8fd1-400d-bcb8-3a91da691aeb" />
+![3e-bel:deel-feature](https://github.com/user-attachments/assets/de7fe8de-dd07-41b4-b3b9-2fde3f8165d3)
+![3e-locationcard-feature](https://github.com/user-attachments/assets/ace1baa6-08c0-437f-860a-fa15d22e66ad)
+![3e-onbekende-informatie-feature](https://github.com/user-attachments/assets/e435f269-8fd1-400d-bcb8-3a91da691aeb)
 
 
 ### Concept 4
 
 > Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 3.
+Hier de dingen zoals de profile van sela benoemen 
+
 
 ![Concept 4](images/concept-4.png)
 

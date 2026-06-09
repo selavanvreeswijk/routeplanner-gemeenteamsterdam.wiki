@@ -1,12 +1,13 @@
-(hier komt afbeelding van van ons tavi met een slash gemeente amsterdam)
-#Design rationale
+# Design Rationale
 
+![TAVI x Gemeente Amsterdam](images/tavi-gemeente-header.png)
 
-**Team:** Sela, Luna Jay, Louise en Xavannah.<br>
-**Opdrachtgever:** Gemeente Amsterdam <br>
-**Coach:** Victor <br>
-**Datum:** 18 Mei t/m 19 Juni 2026<br>
+**Team:** Sela, Luna Jay, Louise en Xavannah
+**Opdrachtgever:** Gemeente Amsterdam
+**Coach:** Victor
+**Datum:** 18 mei t/m 19 juni 2026
 
+---
 
 ## Inhoudsopgave
 
@@ -14,129 +15,252 @@
 2. [Probleemdefinitie](#2-probleemdefinitie)
 3. [Oplossing](#3-oplossing)
 4. [Meetings](#4-meetings)
-5. [Nieuwe Features](#5-nieuwe-features)
-6. [Testplan](#6-testplan)
-7. [Presentaties](#7-presentaties)
-8. [Ontwerpkeuzes](#8-ontwerpkeuzes)
-9. [Verantwoording van de Code](#9-verantwoording-van-de-code)
+5. [Features](#5-features)
+6. [Ontwerpkeuzes](#6-ontwerpkeuzes)
+7. [Testplan](#7-testplan)
+8. [Presentaties](#8-presentaties)
+9. [Verantwoording van de code](#9-verantwoording-van-de-code)
 10. [Bronnen](#10-bronnen)
 
+---
 
 ### Inleiding
+
 Dit document beschrijft de ontwerpkeuzes in ons project. De Design Rationale geeft inzicht in onze aanpak, beslissingen en verantwoording van zowel het ontwerp als de technische implementatie.
 
+---
 
-## 1 Debriefing
+## 1. Debriefing
 
 ### Opdrachtgever
+
 Gemeente Amsterdam wil de stad toegankelijker maken voor inwoners met een lichamelijke beperking.
 
 ### Aanleiding
+
 Mensen met een beperking weten vaak niet welke plekken in Amsterdam toegankelijk voor hen zijn. Er is geen centraal overzicht waar zij snel en eenvoudig kunnen opzoeken of een locatie aansluit bij hun specifieke behoeften.
 
 ### Opdracht
-Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zien welke plekken in de stad toegankelijk zijn waar ze kunnen filteren op hun fysieke beperking.
+
+Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zien welke plekken in de stad toegankelijk zijn, met de mogelijkheid te filteren op hun specifieke beperking.
 
 ### Randvoorwaarden
-* Voldoen aan WCAG 2.1 niveau AA 
-* Volgen van de huisstijl van Gemeente Amsterdam
-* Platform moet onderhoudbaar zijn
 
-## Probleemdefinitie
-> _"Hoe kunnen mensen met een beperking snel en eenvoudig ontdekken welke plekken in Amsterdam toegankelijk zijn voor hen?"_
+- Voldoen aan WCAG 2.1 niveau AA
+- Volgen van de huisstijl van Gemeente Amsterdam
+- Platform moet onderhoudbaar zijn
+
+---
+
+## 2. Probleemdefinitie
+
+> *"Hoe kunnen mensen met een beperking snel en eenvoudig ontdekken welke plekken in Amsterdam toegankelijk zijn voor hen?"*
 
 ### Deelproblemen
-* Er is geen centraal overzicht van toegankelijke locaties in Amsterdam
-* Toegankelijkheid verschilt per persoon (Visueel, lichamelijk etc.)
-* Informatie over toegankelijkheid is onvolledig en moeilijk te vinden
 
-(hier komt afbeelding van probleem analyse)
+- Er is geen centraal overzicht van toegankelijke locaties in Amsterdam
+- Toegankelijkheid verschilt per persoon (visueel, lichamelijk, etc.)
+- Informatie over toegankelijkheid is onvolledig en moeilijk te vinden
 
-## 2. Oplossing
+![Probleemanalyse](images/probleemanalyse.png)
+
+---
+
+## 3. Oplossing
 
 ### Concept
 
-Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen filteren welke locaties in Amsterdam toegankelijk zijn voor hen. Per locatie is direct te zien of ze toegankelijk zijn voor de gebruiker.
+Een platform ontworpen waar gebruikers op basis van hun fysieke beperking kunnen filteren welke locaties in Amsterdam toegankelijk zijn. Per locatie is direct te zien of deze toegankelijk is voor de gebruiker.
 
-(hier komt afbeelding van ons eerste concept design)
+![Eerste concept design](images/concept-design.png)
 
 ### Functionaliteiten
 
 | # | Functionaliteit | Beschrijving |
-|---|-----------------|--------------|
+|---|---|---|
 | 1 | Zoekfunctie | Zoeken op adres of locatienaam als vertrek- en aankomstpunt |
 | 2 | Toegankelijkheidsprofielen | Instellen van persoonlijke behoeften (rolstoel, rollator, visueel) |
-| 3 | Profiel| De gebruikers informatie wordt opgeslagen nadat deze is ingesteld |
+| 3 | Profiel | De gebruikersinformatie wordt opgeslagen nadat deze is ingesteld |
 | 4 | Betrouwbare data | De opgehaalde data is correct, actueel en bruikbaar |
 | 5 | Huisstijl gemeente | Volgt de visuele identiteit en kernwaarden van Gemeente Amsterdam |
 
+---
 
 ## 4. Meetings
 
-### Meetings met Opdrachtgever
+### Meeting Niels — 19 mei 2026
 
-#### Meeting Niels — 19 mei 2026
+> Nog in te vullen — samenvatting en actiepunten.
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+![Meeting Niels 19 mei](images/meeting-niels-19mei.png)
 
-(Afbeeldingen van meeting met gemeente)
+---
 
+### Meeting Gemeente Amsterdam — 22 mei 2026
 
-#### Meeting Gemeente Amsterdam — 22 mei 2026
+> Nog in te vullen — samenvatting en actiepunten.
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+![Meeting gemeente 22 mei](images/meeting-gemeente-22mei.png)
 
-(Afbeeldingen van meeting met gemeente)
+---
 
+### Meeting Gemeente Amsterdam — 28 mei 2026
 
-#### Meeting Gemeente Amsterdam — 28 mei 2026
+> Nog in te vullen — samenvatting en actiepunten.
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+![Meeting gemeente 28 mei](images/meeting-gemeente-28mei.png)
 
-(Afbeeldingen van meeting met gemeente)
+---
 
+### Meeting Victor — 1 juni 2026
 
-#### Meeting Gemeente Amsterdam — 3 juni 2026
+> Nog in te vullen — samenvatting en actiepunten.
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+![Meeting Victor 1 juni](images/meeting-victor-1juni.png)
 
-(Afbeeldingen van meeting met gemeente)
+---
 
+### Meeting Gemeente Amsterdam — 3 juni 2026
 
-### 4.2 Meetings met Coach (victor)
+> Nog in te vullen — samenvatting en actiepunten.
 
-#### Meeting Victor — 1 juni 2026
+![Meeting gemeente 3 juni](images/meeting-gemeente-3juni.png)
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+---
 
-(Afbeeldingen van meeting met victor)
+### Meeting Victor — 8 juni 2026
 
+> Nog in te vullen — samenvatting en actiepunten.
 
+![Meeting Victor 8 juni](images/meeting-victor-8juni.png)
 
-#### Meeting Victor — 8 juni 2026
+---
 
-> Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
+## 5. Features
 
-(Afbeeldingen van meeting met victor)
+> Nog in te vullen — beschrijf hier alle features die in de app zitten, met uitleg per feature waarom deze is toegevoegd en hoe het werkt.
 
+![Features overzicht](images/features-overzicht.png)
 
+---
 
-## Ontwerpkeuzes
+## 6. Ontwerpkeuzes
 
-- Kleurgebruik (probeer rekening te houden met hoge contrasten voor de doelgroep ) 
-- Typografie ( lettergrotes etc. ) 
-- Navigatiestructuur ( waar we rekening houden met de gebruiker hierin) 
-- Componenten ( leg uit hoe we in de componenten hebben toegepast en waarom we voor deze structuur hebben gekozen zoals dat we bepaalde dingen kunnen hergebruike etc.  ) 
+### Kleurgebruik
 
-## Verantwoording van de code 
+> Nog in te vullen — beschrijf de gekozen kleuren, hex-codes en waarom deze kleuren zijn gekozen. Houd rekening met hoge contrasten voor de doelgroep (WCAG AA vereist minimaal 4.5:1).
 
-- Technische keuzes
-- Codestructuur
-- Interessante/complexe onderdelen
+![Kleurenpalet](images/kleurenpalet.png)
 
-## Bronnen 
+### Typografie
 
-* Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
-* Web Content Accessibility Guidelines (WCAG) 2.1 - https://www.w3.org/TR/WCAG21/
-* Huisstijl Gemeente Amsterdam - https://www.amsterdam.nl/stijlweb/?vkurl=huisstijl
-* AANVULLENDE BRONNEN NOG TE MELDEN
+> Nog in te vullen — beschrijf het gekozen lettertype, lettergroottes, regelafstand en waarom deze keuzes toegankelijkheid bevorderen.
+
+![Typografie](images/typografie.png)
+
+### Navigatiestructuur
+
+> Nog in te vullen — beschrijf hoe de navigatie is ingericht met de gebruiker in gedachten. Denk aan tabvolgorde, focus states en duidelijke labels.
+
+![Navigatiestructuur](images/navigatie.png)
+
+### Componenten
+
+> Nog in te vullen — leg uit welke componenten zijn gebruikt, waarom voor deze structuur is gekozen en hoe componenten herbruikbaar zijn ingezet.
+
+![Componenten](images/componenten.png)
+
+---
+
+## 7. Testplan
+
+### Doelstelling
+
+> Invullen Luna
+
+### Testmethode
+
+> Invullen Luna
+
+### Testpersonen
+
+> Invullen Luna
+
+### Resultaten
+
+> Invullen Luna
+
+![Testmoment](images/testmoment.png)
+
+### Conclusies & Iteraties
+
+> Invullen Luna
+
+![Conclusies](images/test-conclusies.png)
+
+---
+
+## 8. Presentaties
+
+### Week 1
+
+> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
+
+![Presentatie week 1](images/presentatie-week1.png)
+
+### Terugkoppeling week 1
+
+> Nog in te vullen — feedback en notes.
+
+---
+
+### Week 2
+
+> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
+
+![Presentatie week 2](images/presentatie-week2.png)
+
+### Terugkoppeling week 2
+
+> Nog in te vullen — feedback en notes.
+
+---
+
+### Week 3
+
+> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
+
+![Presentatie week 3](images/presentatie-week3.png)
+
+### Terugkoppeling week 3
+
+> Nog in te vullen — feedback en notes.
+
+---
+
+## 9. Verantwoording van de code
+
+### Technische keuzes
+
+> Nog in te vullen — beschrijf de gekozen tech stack en de motivatie daarvoor.
+
+### Codestructuur
+
+> Nog in te vullen — hoe is de codebase georganiseerd? Denk aan componenten, services en mappenstructuur.
+
+![Codestructuur](images/codestructuur.png)
+
+### Interessante / complexe onderdelen
+
+> Nog in te vullen — beschrijf technisch uitdagende implementaties zoals de filtering, API-integratie of WCAG-aanpassingen.
+
+![Code voorbeeld](images/code-snippet.png)
+
+---
+
+## 10. Bronnen
+
+- Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
+- [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
+- [Huisstijl Gemeente Amsterdam](https://www.amsterdam.nl/stijlweb/)
+- Aanvullende bronnen nog te melden

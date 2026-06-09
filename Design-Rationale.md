@@ -84,16 +84,12 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 
 #### Meeting Gemeente Amsterdam — 22 mei 2026
 
-**Aanwezig:** Team + Gemeente
-
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
 (Afbeeldingen van meeting met gemeente)
 
 
 #### Meeting Gemeente Amsterdam — 28 mei 2026
-
-**Aanwezig:** Team + Gemeente
 
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
@@ -107,7 +103,7 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 (Afbeeldingen van meeting met gemeente)
 
 
-### 4.2 Meetings met Coach
+### 4.2 Meetings met Coach (victor)
 
 #### Meeting Victor — 1 juni 2026
 

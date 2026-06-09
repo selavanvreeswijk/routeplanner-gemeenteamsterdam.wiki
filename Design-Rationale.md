@@ -1,6 +1,6 @@
 # Design Rationale
 
-![TAVI x Gemeente Amsterdam](images/tavi-gemeente-header.png)
+![TAVI x Gemeente Amsterdam](public/assets/gemeente-tavi.svg)
 
 **Team:** Sela, Luna Jay, Louise en Xavannah
 **Opdrachtgever:** Gemeente Amsterdam

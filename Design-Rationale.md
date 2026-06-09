@@ -180,11 +180,12 @@ Percentages voor toegankelijkheid weghalen, icoontjes gebruiken in plaats daarva
 - [ ] Animaties toevoegen bij eindproduct
 
 
+
 ### Meeting Victor — 1 juni 2026
 
-Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfactoren wegen even zwaar. Alle concepten uitwerken voor de designreview. In deze meeting hebben we besproken met het team wat goed gaat, wat beter kan en onze vervolg stappen. Over het algemeen waren we heel erg tevreden met elkaar in hoe het nu gaat. Onze planning is goed en onze afspraken zijn goed afgestemd.
-<img width="500" height="800" alt="meeting victor 1 junii" src="https://github.com/user-attachments/assets/5ece00e2-5505-496a-8443-a721c772f1e1" />
+Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfactoren wegen even zwaar. Alle concepten uitwerken voor de designreview. In deze meeting hebben we besproken met het team wat goed gaat, wat beter kan en onze vervolgstappen. Over het algemeen waren we heel erg tevreden met elkaar in hoe het nu gaat. Onze planning is goed en onze afspraken zijn goed afgestemd.
 
+![meeting victor 1 juni](https://github.com/user-attachments/assets/5ece00e2-5505-496a-8443-a721c772f1e1)
 
 **Ontbrekende data aanvullen via**
 - Bedrijf mailen
@@ -195,9 +196,11 @@ Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfacto
 - [ ] Testpersonen regelen
 - [ ] Ontbrekende data documenteren in procesboek en designreview
 
+---
 
 ### Meeting Gemeente Amsterdam — 3 juni 2026
-Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag gebruikt worden mits vermeld wordt dat het onjuist kan zijn. Na onboarding kunnen beperkingsopties verborgen worden, aanpasbaar via profiel. 
+
+Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag gebruikt worden mits vermeld wordt dat het onjuist kan zijn. Na onboarding kunnen beperkingsopties verborgen worden, aanpasbaar via profiel.
 
 **Actiepunten**
 - [ ] Testpersonen vinden via social media
@@ -211,11 +214,13 @@ Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag g
 - [ ] Werkende filters implementeren
 - [ ] Profiel werkend maken met local storage
 
+---
 
 ### Meeting Victor — 8 juni 2026
 
-"Onbekend" is niet duidelijk genoeg, toon wat de gebruiker kan doen om meer info te krijgen. Documenteer het verzamelen van locatie-informatie goed in het procesboek. Ook deze meeting hadden we het weer over wat goed ging, wat beter kan en onze vervolg stappen. Nogmaals we vinden het super goed gaan. We merken echt dat we een een goed doel voor ogen hebben en dat we echt iets creëren wat goed is. In onze meeting hadden we kort besproken dat het heel even kort mis ging met het mergen. Maar dat hadden we goed opgelost. Op dat vlak gaat het al veel beter. Onze vervolg stappen zijn eigenlijk dingen voor het afronden van de webiste en de "nice to have" toe te voegen wat de opdracht gever wilt. 
-<img width="2048" height="1536" alt="meeting-victor-8juni" src="https://github.com/user-attachments/assets/be6f9361-3eb6-4838-91d9-19fb9bec1565" />
+"Onbekend" is niet duidelijk genoeg, toon wat de gebruiker kan doen om meer info te krijgen. Documenteer het verzamelen van locatie-informatie goed in het procesboek. Ook deze meeting hadden we het weer over wat goed ging, wat beter kan en onze vervolgstappen. We merken echt dat we een goed doel voor ogen hebben en iets creëren wat goed is. Kort besproken dat het even mis ging met het mergen, maar dat hadden we goed opgelost. Onze vervolgstappen zijn het afronden van de website en de nice-to-haves toevoegen.
+
+![meeting victor 8 juni](https://github.com/user-attachments/assets/be6f9361-3eb6-4838-91d9-19fb9bec1565)
 
 **Technische feedback**
 - Zoekfunctie server-side afhandelen met Enter-ondersteuning en `q` als parameter

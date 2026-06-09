@@ -100,7 +100,7 @@ Op de detail pagina hebben we duidelijk de locatie van de gebruiker. Daarbij wil
 ### Concept 3
 
 Op het laatste concept kregen we wat feedback. Namelijk dat dat de badges en de dots niet van toepassing zijn. En dat het eigenlijk een beetje onnodige is in informatie en onbetrouwbaar want het kan voor iemand met een rolstoel kan het beter toegankelijk zijn dan voor iemand die blind is en dan geeft hij de procenten voor aan de persoon die blind is maar iemand met een rolstoel heeft er niks aan. Dus dat is een lastige oplossing om op te lossen als we niet weten hoe. Daarmee zijn we met een oplossing gekomen door Sanne. Wat nou als je de icoontjes gebruikt om daar neer te zetten zodat je kan zien voor welke hij toegankelijk is. Stel je selecteert je beperking als rolstoel gebruiker. Dan filtert hij op rolstoel gebruiker maar dan zie je ook dat hij bijvoorbeeld ook toegankelijk is voor iemand die blind is. Ook moesten we ons meer focussen op responsiveness. Dat hebben we weten te fixen. En ook vroeg onze opdracht gever om een soort onboarding te maken (een soort profiel) voor in het begin zodat je je keuzen van je beperking al kan invullen. zodat hij word opgeslagen in de website als local storage. Dus dan hoeft de gebruiker niet op nieuw elke keer in te vullen wat zijn of haar beperking is.
-<img width="11320" height="3208" alt="3e-concept" src="https://github.com/user-attachments/assets/4f6e368b-c550-4811-bb9f-6d979335faad" />
+<img width="6400" height="6896" alt="3e-concept" src="https://github.com/user-attachments/assets/5e9a4c0b-660d-4e9a-b3ae-187b22a3a92a" />
 
 
 ### Features in concept 3

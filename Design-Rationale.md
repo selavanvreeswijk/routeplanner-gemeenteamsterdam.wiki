@@ -3,22 +3,22 @@
 **Coach:** Victor <br>
 **Datum:** 18 Mei t/m 19 Juni 2026<br>
 
+
+
+(hier komt afbeelding van ons /tavi)
+
 ## Debriefing
 
 ### Opdrachtgever
-
 Gemeente Amsterdam wil de stad toegankelijker maken voor inwoners met een lichamelijke beperking.
 
 ### Aanleiding
-
 Mensen met een beperking weten vaak niet welke plekken in Amsterdam toegankelijk voor hen zijn. Er is geen centraal overzicht waar zij snel en eenvoudig kunnen opzoeken of een locatie aansluit bij hun specifieke behoeften.
 
 ### Opdracht
-
 Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zien welke plekken in de stad toegankelijk zijn waar ze kunnen filteren op hun fysieke beperking.
 
 ### Randvoorwaarden
-
 * Voldoen aan WCAG 2.1 niveau AA 
 * Volgen van de huisstijl van Gemeente Amsterdam
 * Platform moet onderhoudbaar zijn
@@ -27,10 +27,11 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 > _"Hoe kunnen mensen met een beperking snel en eenvoudig ontdekken welke plekken in Amsterdam toegankelijk zijn voor hen?"_
 
 ### Deelproblemen
-
 * Er is geen centraal overzicht van toegankelijke locaties in Amsterdam
 * Toegankelijkheid verschilt per persoon (Visueel, lichamelijk etc.)
 * Informatie over toegankelijkheid is onvolledig en moeilijk te vinden
+
+(hier komt afbeelding van probleem analyse)
 
 ## Oplossing
 

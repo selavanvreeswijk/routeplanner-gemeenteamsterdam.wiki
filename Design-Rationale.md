@@ -93,7 +93,7 @@ Wat we tot nu toe hadden toegevoegd voor onze atlasversie: de afstandsindicator,
 
 ![2e-locationcard-feature](https://github.com/user-attachments/assets/aba3d0a1-98e7-4ea0-9088-14575e20a87a)
 
-Ook hebben we op de homepagina de opties om te kiezen voor filters, dus voor welke beperking je hebt — bijvoorbeeld rollator of visueel. Ook kun je kiezen tussen een lijstweergave of de kaartweergave.
+Ook hebben we op de homepagina de opties om te kiezen voor filters, dus voor welke beperking je hebt bijvoorbeeld rollator of visueel. Ook kun je kiezen tussen een lijstweergave of de kaartweergave.
 
 ![2e-display filter-feature](https://github.com/user-attachments/assets/24f83bc0-54b4-4cd7-81f8-985c04e8d148)
 
@@ -105,9 +105,9 @@ Op de detailpagina tonen we duidelijk de locatie van de gebruiker. Daarbij wille
 
 ### Concept 3
 
-Bij het laatste concept kregen we wat feedback. Namelijk dat de badges en de dots niet van toepassing zijn — het is eigenlijk onnodige en onbetrouwbare informatie, want een locatie kan voor iemand met een rolstoel beter toegankelijk zijn dan voor iemand die blind is. De percentages zijn dan niet relevant voor de juiste persoon. Dat is een lastig probleem om op te lossen als je niet weet voor wie je het toont.
+Bij het laatste concept kregen we wat feedback. Namelijk dat de badges en de dots niet van toepassing zijn het is eigenlijk onnodige en onbetrouwbare informatie, want een locatie kan voor iemand met een rolstoel beter toegankelijk zijn dan voor iemand die blind is. De percentages zijn dan niet relevant voor de juiste persoon. Dat is een lastig probleem om op te lossen als je niet weet voor wie je het toont.
 
-Sanne kwam met een oplossing: wat als je icoontjes gebruikt om te laten zien voor welke beperkingen de locatie toegankelijk is? Stel je selecteert rolstoelgebruiker als beperking — dan filtert hij op rolstoelgebruikers, maar je ziet ook dat de locatie bijvoorbeeld toegankelijk is voor iemand die blind is.
+Sanne kwam met een oplossing: wat als je icoontjes gebruikt om te laten zien voor welke beperkingen de locatie toegankelijk is? Stel je selecteert rolstoelgebruiker als beperking dan filtert hij op rolstoelgebruikers, maar je ziet ook dat de locatie bijvoorbeeld toegankelijk is voor iemand die blind is.
 
 Ook moesten we ons meer focussen op responsiveness, wat we hebben weten op te lossen. Daarnaast vroeg de opdrachtgever om een soort onboarding (een profiel) aan het begin, zodat je je beperking al kunt invullen en dit wordt opgeslagen als local storage. Zo hoeft de gebruiker niet elke keer opnieuw in te vullen wat zijn of haar beperking is.
 
@@ -115,7 +115,7 @@ Ook moesten we ons meer focussen op responsiveness, wat we hebben weten op te lo
 
 ### Features in concept 3
 
-We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleuren die bij de beperkingen horen. Een print-, bel- en deeloptie voor de locatie zijn toegevoegd voor de gebruikers. We hebben de locatie-informatie uitgebreid met bekende én onbekende informatie — de onbekende informatie wordt grijs weergegeven als "disabled". Ook wilde de opdrachtgever categorieën en subcategorieën toevoegen, wat we hebben gedaan.
+We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleuren die bij de beperkingen horen. Een print, bel en deeloptie voor de locatie zijn toegevoegd voor de gebruikers. We hebben de locatie-informatie uitgebreid met bekende en onbekende informatie de onbekende informatie wordt grijs weergegeven als "disabled". Ook wilde de opdrachtgever categorieën en subcategorieën toevoegen, wat we hebben gedaan.
 
 ![3e-bel:deel-feature](https://github.com/user-attachments/assets/de7fe8de-dd07-41b4-b3b9-2fde3f8165d3)
 ![3e-locationcard-feature](https://github.com/user-attachments/assets/ace1baa6-08c0-437f-860a-fa15d22e66ad)
@@ -147,49 +147,99 @@ Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het do
 
 ### Meeting Niels — 19 mei 2026
 
-> Nog in te vullen — samenvatting en actiepunten.
+Focus ligt op een toegankelijkheidskaart, niet een routeplanner. Data komt van de gemeente Amsterdam via de API-bank. Dataset heeft gaten maar moet wel zichtbaar zijn.
 
-![Meeting Niels 19 mei](images/meeting-niels-19mei.png)
+**Prioriteiten**
+- Filteren & weergeven is de hoofdfocus
+- Routeplanner is extra, niet de kern
+- Gebruikersinput is nice-to-have maar kan onbetrouwbaar zijn
+
+**Contactpersonen**
+- Niels — primair aanspreekpunt, vragen via werkmail op vrijdag
+- Gizing — CMD-gericht, reageert minder snel
+- Sebastiaan Spoor — toegankelijkheidsexpert, test het project tijdens het proces
+
+**Actiepunten**
+- [ ] Welke andere filteropties voor fysieke beperkingen kunnen we uitwerken?
+- [ ] Hoe verwerken we de kilometerstand zonder routeplanner?
+- [ ] Percentages vervangen door icoontjes
 
 ---
 
 ### Meeting Gemeente Amsterdam — 22 mei 2026
 
-> Nog in te vullen — samenvatting en actiepunten.
+Percentages voor toegankelijkheid weghalen, icoontjes gebruiken in plaats daarvan. Niet te veel focussen op de aangeleverde data.
 
-![Meeting gemeente 22 mei](images/meeting-gemeente-22mei.png)
-
----
-
-### Meeting Gemeente Amsterdam — 28 mei 2026
-
-> Nog in te vullen — samenvatting en actiepunten.
-
-![Meeting gemeente 28 mei](images/meeting-gemeente-28mei.png)
+**Actiepunten**
+- [ ] Screenshot sturen van de detailpagina
+- [ ] High contrast mode toevoegen
+- [ ] Zoekfunctie uitbreiden met categorieën
+- [ ] Percentages weghalen
+- [ ] Alleen relevante info tonen per beperking
+- [ ] Voorkeursprofiel via local storage
+- [ ] Events toevoegen als nice-to-have
+- [ ] Animaties toevoegen bij eindproduct
 
 ---
 
 ### Meeting Victor — 1 juni 2026
 
-> Nog in te vullen — samenvatting en actiepunten.
+Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfactoren wegen even zwaar. Alle concepten uitwerken voor de designreview.
 
-![Meeting Victor 1 juni](images/meeting-victor-1juni.png)
+**Ontbrekende data aanvullen via**
+- Bedrijf mailen
+- Locatie zelf bezoeken
+- Website van de locatie raadplegen
+
+**Actiepunten**
+- [ ] Testpersonen regelen
+- [ ] Ontbrekende data documenteren in procesboek en designreview
 
 ---
 
 ### Meeting Gemeente Amsterdam — 3 juni 2026
 
-> Nog in te vullen — samenvatting en actiepunten.
+Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag gebruikt worden mits vermeld wordt dat het onjuist kan zijn. Na onboarding kunnen beperkingsopties verborgen worden, aanpasbaar via profiel.
 
-![Meeting gemeente 3 juni](images/meeting-gemeente-3juni.png)
+**Actiepunten**
+- [ ] Testpersonen vinden via social media
+- [ ] Filters toevoegen voor categorieën
+- [ ] Kilometerstand tonen op detailpagina
+- [ ] Responsive maken voor desktop en tablet
+- [ ] Icoontjes testen in mockup
+- [ ] Zoekfunctie: gezochte letters dikgedrukt in aanbevelingen
+- [ ] High contrast mode toevoegen
+- [ ] Print- en deeloptie toevoegen
+- [ ] Werkende filters implementeren
+- [ ] Profiel werkend maken met local storage
 
 ---
 
 ### Meeting Victor — 8 juni 2026
 
-> Nog in te vullen — samenvatting en actiepunten.
+"Onbekend" is niet duidelijk genoeg — toon wat de gebruiker kan doen om meer info te krijgen. Documenteer het verzamelen van locatie-informatie goed in het procesboek.
 
-![Meeting Victor 8 juni](images/meeting-victor-8juni.png)
+**Technische feedback**
+- Zoekfunctie server-side afhandelen met Enter-ondersteuning en `q` als parameter
+- Gedeelde layout-pagina aanmaken met globale import
+- Leaflet importeren vanuit pakket in plaats van CDN
+
+**Designfeedback**
+- Gemeente Amsterdam-logo groter maken
+- Kaartinteractie fixen bij klikken op locatie
+- Toegankelijkheidssectie opsplitsen in "aanwezig" en "niet aanwezig"
+- Locatiekaarten compacter maken, grid-optie overwegen
+
+**Actiepunten**
+- [ ] Logo vergroten
+- [ ] Kaartinteractie fixen
+- [ ] Filters tonen op indexpagina vanuit onboarding
+- [ ] Navigatie naar locatie toevoegen op kaart
+- [ ] Smooth inzoomen bij geolocation
+- [ ] Toegankelijkheidssectie opsplitsen op detailpagina
+- [ ] Zoekfunctie verbeteren met Enter en server-side rendering
+- [ ] Gedeelde layout-pagina aanmaken
+- [ ] Telefoonnummer zichtbaar weergeven bij beloptie
 
 ---
 

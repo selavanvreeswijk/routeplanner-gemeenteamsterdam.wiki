@@ -20,13 +20,9 @@
 8. [Verantwoording van de code](#8-verantwoording-van-de-code)
 9. [Bronnen](#9-bronnen)
 
----
-
 ### Inleiding
 
 Dit document beschrijft de ontwerpkeuzes in ons project. De Design Rationale geeft inzicht in onze aanpak, beslissingen en verantwoording van zowel het ontwerp als de technische implementatie.
-
----
 
 ## 1. Debriefing
 

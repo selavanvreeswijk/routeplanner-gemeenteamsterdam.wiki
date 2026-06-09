@@ -67,6 +67,17 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ## 3. Oplossing
 
+### Concept 1
+
+> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 1.
+
+![Concept 2](images/concept-2.png)
+
+### Nieuwe features in concept 2
+
+> Nog in te vullen — benoem hier de features die zijn toegevoegd.
+
+
 ### Concept 2
 
 > Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 1.
@@ -77,7 +88,6 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 > Nog in te vullen — benoem hier de features die zijn toegevoegd.
 
----
 
 ### Concept 3
 
@@ -89,7 +99,6 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 > Nog in te vullen — benoem hier de features die zijn toegevoegd.
 
----
 
 ### Concept 4
 

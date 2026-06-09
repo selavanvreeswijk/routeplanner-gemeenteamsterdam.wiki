@@ -1,5 +1,5 @@
 # Design Rationale
-
+<img width="3603" height="975" alt="gemeente-tavi" src="https://github.com/user-attachments/assets/11590400-3880-4b11-94fd-979034f5ed64" />
 ![TAVI x Gemeente Amsterdam](public/assets/gemeente-tavi.svg)
 
 **Team:** Sela, Luna Jay, Louise en Xavannah

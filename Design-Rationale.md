@@ -124,15 +124,12 @@ We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleur
 
 ### Concept 4
 
-> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 3.
-Hier de dingen zoals de profile van sela benoemen 
-
-
-![Concept 4](images/concept-4.png)
+Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
 
 ### Nieuwe features in concept 4
 
 > Nog in te vullen — benoem hier de features die zijn toegevoegd.
+
 
 ### Functionaliteiten
 

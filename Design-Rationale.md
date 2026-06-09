@@ -16,9 +16,8 @@
 4. [Meetings](#4-meetings)
 5. [Ontwerpkeuzes](#5-ontwerpkeuzes)
 6. [Testplan](#6-testplan)
-7. [Presentaties](#7-presentaties)
-8. [Verantwoording van de code](#8-verantwoording-van-de-code)
-9. [Bronnen](#9-bronnen)
+7. [Verantwoording van de code](#7-verantwoording-van-de-code)
+8. [Bronnen](#8-bronnen)
 
 ### Inleiding
 
@@ -245,29 +244,28 @@ Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag g
 
 ### Kleurgebruik
 
-> Nog in te vullen — beschrijf de gekozen kleuren, hex-codes en waarom deze kleuren zijn gekozen. Houd rekening met hoge contrasten voor de doelgroep (WCAG AA vereist minimaal 4.5:1).
-
 bespreek hier de kleuren rood groen en oranje. 
+Nog invullen
 
-![Kleurenpalet](images/kleurenpalet.png)
+(images)
 
 ### Typografie
 
-> Nog in te vullen — beschrijf het gekozen lettertype, lettergroottes, regelafstand en waarom deze keuzes toegankelijkheid bevorderen.
+Nog invullen
 
-![Typografie](images/typografie.png)
+(images)
 
 ### Navigatiestructuur
 
-> Nog in te vullen — beschrijf hoe de navigatie is ingericht met de gebruiker in gedachten. Denk aan tabvolgorde, focus states en duidelijke labels.
+Nog invullen
 
-![Navigatiestructuur](images/navigatie.png)
+(images)
 
 ### Componenten
 
-> Nog in te vullen — leg uit welke componenten zijn gebruikt, waarom voor deze structuur is gekozen en hoe componenten herbruikbaar zijn ingezet.
+Nog invullen
 
-![Componenten](images/componenten.png)
+(images)
 
 ---
 
@@ -275,89 +273,52 @@ bespreek hier de kleuren rood groen en oranje.
 
 ### Doelstelling
 
-> Invullen Luna
+invullen luna
 
 ### Testmethode
 
-> Invullen Luna
+invullen luna
 
 ### Testpersonen
 
-> Invullen Luna
+invullen luna
 
 ### Resultaten
 
-> Invullen Luna
+invullen luna
 
-![Testmoment](images/testmoment.png)
+(images)
+
 
 ### Conclusies & Iteraties
 
-> Invullen Luna
+invullen luna
 
-![Conclusies](images/test-conclusies.png)
-
----
-
-## 7. Presentaties
-
-### Week 1
-
-> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
-
-![Presentatie week 1](images/presentatie-week1.png)
-
-### Terugkoppeling week 1
-
-> Nog in te vullen — feedback en notes.
+(images)
 
 ---
 
-### Week 2
-
-> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
-
-![Presentatie week 2](images/presentatie-week2.png)
-
-### Terugkoppeling week 2
-
-> Nog in te vullen — feedback en notes.
-
----
-
-### Week 3
-
-> Nog in te vullen — datum, aanwezigen en de kern van de gepresenteerde inzichten.
-
-![Presentatie week 3](images/presentatie-week3.png)
-
-### Terugkoppeling week 3
-
-> Nog in te vullen — feedback en notes.
-
----
-
-## 8. Verantwoording van de code
+## 7. Verantwoording van de code
 
 ### Technische keuzes
 
-> Nog in te vullen — beschrijf de gekozen tech stack en de motivatie daarvoor.
+invullen allemaal
 
 ### Codestructuur
 
-> Nog in te vullen — hoe is de codebase georganiseerd? Denk aan componenten, services en mappenstructuur.
+invullen allemaal
 
-![Codestructuur](images/codestructuur.png)
+(images code snippets)
 
 ### Interessante / complexe onderdelen
 
-> Nog in te vullen — beschrijf technisch uitdagende implementaties zoals de filtering, API-integratie of WCAG-aanpassingen.
+invullen allemaal
 
-![Code voorbeeld](images/code-snippet.png)
+(images code snippets)
 
 ---
 
-## 9. Bronnen
+## 8. Bronnen
 
 - Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
 - [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)

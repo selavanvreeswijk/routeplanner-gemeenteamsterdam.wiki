@@ -190,7 +190,6 @@ Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfacto
 - [ ] Testpersonen regelen
 - [ ] Ontbrekende data documenteren in procesboek en designreview
 
----
 
 ### Meeting Gemeente Amsterdam — 3 juni 2026
 
@@ -208,7 +207,6 @@ Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag g
 - [ ] Werkende filters implementeren
 - [ ] Profiel werkend maken met local storage
 
----
 
 ### Meeting Victor — 8 juni 2026
 
@@ -237,7 +235,6 @@ Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag g
 - [ ] Zoekfunctie verbeteren met Enter en server-side rendering
 - [ ] Gedeelde layout-pagina aanmaken
 - [ ] Telefoonnummer zichtbaar weergeven bij beloptie
-
 
 
 ## 5. Ontwerpkeuzes

@@ -128,7 +128,7 @@ Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het do
 
 ### Nieuwe features in concept 4
 
-> Nog in te vullen — benoem hier de features die zijn toegevoegd.
+Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
 
 
 ### Functionaliteiten

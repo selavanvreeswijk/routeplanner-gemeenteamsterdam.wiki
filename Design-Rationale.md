@@ -1,5 +1,7 @@
 (hier komt afbeelding van van ons tavi met een slash gemeente amsterdam)
 #Design rationale
+
+
 **Team:** Sela, Luna Jay, Louise en Xavannah.<br>
 **Opdrachtgever:** Gemeente Amsterdam <br>
 **Coach:** Victor <br>
@@ -71,17 +73,14 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 
 ## 4. Meetings
 
-### 4.1 Meetings met Opdrachtgever
+### Meetings met Opdrachtgever
 
 #### Meeting Niels — 19 mei 2026
 
-**Aanwezig:** Team + Niels
-
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
-![Notities meeting Niels 19 mei](images/meeting-niels-19mei.png)
+(Afbeeldingen van meeting met gemeente)
 
----
 
 #### Meeting Gemeente Amsterdam — 22 mei 2026
 
@@ -89,9 +88,8 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
-![Notities gemeente 22 mei](images/meeting-gemeente-22mei.png)
+(Afbeeldingen van meeting met gemeente)
 
----
 
 #### Meeting Gemeente Amsterdam — 28 mei 2026
 
@@ -99,35 +97,27 @@ Een platform ontwerpen waar gebruikers op basis van hun fysieke beperking kunnen
 
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
-![Notities gemeente 28 mei](images/meeting-gemeente-28mei.png)
+(Afbeeldingen van meeting met gemeente)
 
----
 
 #### Meeting Gemeente Amsterdam — 3 juni 2026
 
-**Aanwezig:** Team + Gemeente
-
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
-![Notities gemeente 3 juni](images/meeting-gemeente-3juni.png)
+(Afbeeldingen van meeting met gemeente)
 
----
 
 ### 4.2 Meetings met Coach
 
 #### Meeting Victor — 1 juni 2026
 
-**Aanwezig:** Team + Victor
-
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 
 (Afbeeldingen van meeting met victor)
 
----
+
 
 #### Meeting Victor — 8 juni 2026
-
-**Aanwezig:** Team + Victor
 
 > Nog in te vullen — voeg hier de samenvatting en actiepunten toe.
 

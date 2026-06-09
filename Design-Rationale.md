@@ -67,11 +67,39 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ## 3. Oplossing
 
-### Concept
+### Concept 2
 
-Een platform ontworpen waar gebruikers op basis van hun fysieke beperking kunnen filteren welke locaties in Amsterdam toegankelijk zijn. Per locatie is direct te zien of deze toegankelijk is voor de gebruiker.
+> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 1.
 
-![Eerste concept design](images/concept-design.png)
+![Concept 2](images/concept-2.png)
+
+### Nieuwe features in concept 2
+
+> Nog in te vullen — benoem hier de features die zijn toegevoegd.
+
+---
+
+### Concept 3
+
+> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 2.
+
+![Concept 3](images/concept-3.png)
+
+### Nieuwe features in concept 3
+
+> Nog in te vullen — benoem hier de features die zijn toegevoegd.
+
+---
+
+### Concept 4
+
+> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 3.
+
+![Concept 4](images/concept-4.png)
+
+### Nieuwe features in concept 4
+
+> Nog in te vullen — benoem hier de features die zijn toegevoegd.
 
 ### Functionaliteiten
 

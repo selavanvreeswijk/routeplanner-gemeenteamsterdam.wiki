@@ -14,12 +14,11 @@
 2. [Probleemdefinitie](#2-probleemdefinitie)
 3. [Oplossing](#3-oplossing)
 4. [Meetings](#4-meetings)
-5. [Features](#5-features)
-6. [Ontwerpkeuzes](#6-ontwerpkeuzes)
-7. [Testplan](#7-testplan)
-8. [Presentaties](#8-presentaties)
-9. [Verantwoording van de code](#9-verantwoording-van-de-code)
-10. [Bronnen](#10-bronnen)
+5. [Ontwerpkeuzes](#5-ontwerpkeuzes)
+6. [Testplan](#6-testplan)
+7. [Presentaties](#7-presentaties)
+8. [Verantwoording van de code](#8-verantwoording-van-de-code)
+9. [Bronnen](#9-bronnen)
 
 ---
 
@@ -69,11 +68,11 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ### Concept 1
 
-> Nog in te vullen — beschrijf wat er veranderd of verbeterd is t.o.v. concept 1.
+Voor het eerste concept zijn we aan de slag
 
 ![Concept 2](images/concept-2.png)
 
-### Nieuwe features in concept 2
+### Nieuwe features in concept 1
 
 > Nog in te vullen — benoem hier de features die zijn toegevoegd.
 
@@ -172,15 +171,8 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ---
 
-## 5. Features
 
-> Nog in te vullen — beschrijf hier alle features die in de app zitten, met uitleg per feature waarom deze is toegevoegd en hoe het werkt.
-
-![Features overzicht](images/features-overzicht.png)
-
----
-
-## 6. Ontwerpkeuzes
+## 5. Ontwerpkeuzes
 
 ### Kleurgebruik
 
@@ -208,7 +200,7 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ---
 
-## 7. Testplan
+## 6. Testplan
 
 ### Doelstelling
 
@@ -236,7 +228,7 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ---
 
-## 8. Presentaties
+## 7. Presentaties
 
 ### Week 1
 
@@ -274,7 +266,7 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ---
 
-## 9. Verantwoording van de code
+## 8. Verantwoording van de code
 
 ### Technische keuzes
 
@@ -294,7 +286,7 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 
 ---
 
-## 10. Bronnen
+## 9. Bronnen
 
 - Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
 - [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)

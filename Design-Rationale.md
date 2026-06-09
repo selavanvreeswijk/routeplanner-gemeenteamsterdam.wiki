@@ -183,7 +183,7 @@ Percentages voor toegankelijkheid weghalen, icoontjes gebruiken in plaats daarva
 ### Meeting Victor — 1 juni 2026
 
 Data mag gefaked worden voor de schoolopdracht. Niet alle toegankelijkheidsfactoren wegen even zwaar. Alle concepten uitwerken voor de designreview. In deze meeting hebben we besproken met het team wat goed gaat, wat beter kan en onze vervolg stappen. Over het algemeen waren we heel erg tevreden met elkaar in hoe het nu gaat. Onze planning is goed en onze afspraken zijn goed afgestemd.
-<img width="5120" height="3840" alt="meeting victor 1 junii" src="https://github.com/user-attachments/assets/5ece00e2-5505-496a-8443-a721c772f1e1" />
+<img width="500" height="800" alt="meeting victor 1 junii" src="https://github.com/user-attachments/assets/5ece00e2-5505-496a-8443-a721c772f1e1" />
 
 
 **Ontbrekende data aanvullen via**

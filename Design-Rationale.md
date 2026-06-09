@@ -75,7 +75,6 @@ Wat hier belangrijk was, is dat we een vertreklocatie en een bestemmingslocatie 
 ![1e-concept-vanaf-naar-feature](https://github.com/user-attachments/assets/83ab07bc-e357-4b7a-b527-72634304d152)
 ![1e-route-text-feature](https://github.com/user-attachments/assets/fe36495b-34d4-4e08-94fe-f481bfd88390)
 
----
 
 ### Concept 2
 
@@ -97,7 +96,6 @@ Op de detailpagina tonen we duidelijk de locatie van de gebruiker. Daarbij wille
 
 ![2e-detailpage-feature](https://github.com/user-attachments/assets/4e07c2b2-07e8-450d-9537-005b568d688f)
 
----
 
 ### Concept 3
 
@@ -126,6 +124,7 @@ Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het do
 
 Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
 
+---
 
 ### Functionaliteiten
 

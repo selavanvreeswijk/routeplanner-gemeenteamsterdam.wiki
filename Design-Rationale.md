@@ -117,6 +117,7 @@ We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleur
 
 ### Concept 4
 
+Bij concept 4 zijn we aan de slag gegaan met het maken van de rest van de pagina. Bijvoorbeeld punten dat we hebben verbeterd. Meer reonsiveness gedaaan (halve layout van de dekstop versie) Profiel hebben we beter uitgewerkt. Als je bij de onboarding kiest voor rolstoel gebruiker dan slaat hij op wanneer je door gaat naar de volgende pagina. Dan word je keuze opgeslagen. In je profiel kan je je beperking aanpassen. 
 Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
 
 ### Nieuwe features in concept 4

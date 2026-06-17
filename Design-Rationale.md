@@ -242,28 +242,30 @@ Naam idee: TAVI (Toegankelijk Amsterdam Voor Iedereen). Openstreetmap-data mag g
 
 ### Kleurgebruik
 
-bespreek hier de kleuren rood groen en oranje. 
-Nog invullen
+TAVI maakt gebruik van het huisstijlpalet van Gemeente Amsterdam, met rood (#E0000A) als primaire kleur. Dit rood wordt consequent ingezet in de header, knoppen en actieve states, waardoor de applicatie direct herkenbaar is als gemeentelijk product.
+Voor de toegankelijkheidsprofielen worden functionele accentkleuren gebruikt om onderscheid te maken: groen voor "Rolstoel", blauw voor "Hidden disability", oranje/goud voor "Slechthorend", en roze voor "Slechtziend". Dit zorgt ervoor dat gebruikers hun profiel visueel snel kunnen herkennen, ook zonder de tekst te lezen.
+De applicatie ondersteunt drie weergavemodi: een standaard lichte modus (wit/rood), een donkere modus (zwart/donkerrood), en een hoog contrast modus met een geel-zwarte header. Dit geeft gebruikers met visuele beperkingen directe controle over het contrast, passend bij de doelgroep.
+Geselecteerde profielkaarten krijgen een licht gekleurde achtergrond (groen of blauw) in plaats van alleen een randverandering, zodat de selectie duidelijk zichtbaar is voor gebruikers met een slechtere kleurdiscriminatie.
 
-(images)
-
-### Typografie
-
-Nog invullen
-
-(images)
 
 ### Navigatiestructuur
 
-Nog invullen
-
-(images)
+TAVI hanteert een lineaire onboarding gevolgd door een split-screen hoofdscherm. De gebruiker doorloopt eerst een kort instelscherm (naam + profiel), waarna het hoofdscherm wordt getoond. Dit minimaliseert de drempel voor nieuwe gebruikers.
+Het hoofdscherm bestaat uit een lijstweergave links en een kaart rechts. Beide zijn gekoppeld: een klik op een locatie in de lijst toont een pin op de kaart, en omgekeerd. Zo kunnen gebruikers afhankelijk van hun voorkeur de informatie ruimtelijk of lijstvorm verkennen.
+De filterstructuur is gelaagd: het gekozen toegankelijkheidsprofiel werkt als een persistente basisfilter (zichtbaar bovenaan de lijst), terwijl categorie en subcategorie als secundaire filters dienen. Dit maakt duidelijk dat locaties altijd worden gefilterd op jouw situatie.
+Vanuit de lijst navigeer je naar een detailpagina per locatie, met een duidelijke "Terug"-knop. Op de detailpagina zijn beschikbare en niet-beschikbare voorzieningen visueel gescheiden in groen (beschikbaar) en rood (niet beschikbaar).
 
 ### Componenten
 
-Nog invullen
+Profielkaarten (onboarding): De zes toegankelijkheidsprofielen worden weergegeven als klikbare kaarten in een 2×3 grid. Meerdere profielen zijn tegelijkertijd selecteerbaar, wat inspeelt op de realiteit dat gebruikers meerdere beperkingen kunnen hebben. Selectie wordt aangegeven via achtergrondkleur én een kleurverandering van het icoon.
 
-(images)
+Toegankelijkheidstags: Op de locatiekaarten in de lijst worden toegankelijkheidskenmerken getoond als gekleurde pill-badges (bijv. "Rolstoel", "Slechtziend"). Elke tag heeft een eigen kleur die consistent terugkomt door de hele applicatie.
+
+Zoekbalk: De zoekbalk staat prominent bovenaan, in de rode header, waardoor het de primaire actie is na het laden van het hoofdscherm. De balk ondersteunt zowel gebouwnamen als adressen.
+
+Profielslide-over: Via de "Hi, [naam]"-knop rechtsboven opent een slide-over paneel waarmee de gebruiker zijn profiel snel kan aanpassen of van weergavemodus wisselen (licht/donker/hoog contrast) — zonder de huidige zoekcontext te verlaten.
+
+Locatiedetailpagina: Voorzieningenblokken op de detailpagina zijn opgesplitst in "Beschikbaar" (groene achtergrond) en "Niet beschikbaar" (rode achtergrond), met iconen per voorziening. Dit maakt de pagina snel scanbaar, ook voor gebruikers die moeite hebben met lange teksten.
 
 ---
 
@@ -271,28 +273,58 @@ Nog invullen
 
 ### Doelstelling
 
-invullen luna
+Het doel van de gebruikerstests was om te verifiëren of TAVI bruikbaar en begrijpelijk is voor mensen met uiteenlopende beperkingen — zowel bij gebruik met muis als met toetsenbord en screenreader. Specifieke aandachtspunten waren de leesbaarheid van de profielkeuze, de werking van de toegankelijkheidsfilters, de duidelijkheid van de badges op locatiekaarten en de informatiedichtheid op de detailpagina.
 
 ### Testmethode
 
-invullen luna
+Er zijn twee afzonderlijke testronden uitgevoerd. De eerste ronde betrof een functionele test waarbij alle testcases handmatig werden doorlopen op desktop (Chrome), gericht op de technisch correcte werking van filters, navigatie en datapresentatie. De tweede ronde was een gebruikerstest met een screenreader, waarbij een testpersoon met visuele beperking de applicatie bediende via VoiceOver/NVDA. Bij beide ronden kreeg de testpersoon een taak zonder verdere uitleg, waarna observaties werden genoteerd zonder te sturen.
 
 ### Testpersonen
 
-invullen luna
+Er hebben twee testpersonen deelgenomen. Barbara was de eerste testpersoon, zij testte de applicatie als reguliere gebruiker met muis op desktop. Berend was de tweede testpersoon, hij navigeerde met toetsenbord en screenreader vanuit een visuele beperking
 
 ### Resultaten
 
-invullen luna
+Uit de tests kwamen drie grote problemen naar voren:
 
-(images)
+De detailpagina miste context — gebruikers wisten niet waar een locatie lag en wilden ook openingstijden en een websitelink zien.
+
+Keyboard- en screenreader-toegankelijkheid schoot tekort — de profielkaarten waren niet te selecteren via Tab/Enter, alleen via muisklik.
+
+Contrast was onvoldoende — vooral in dark mode waren tekst en toegankelijkheidsblokken slecht leesbaar.
 
 
 ### Conclusies & Iteraties
 
-invullen luna
+Uit beide gebruikerstests kwamen duidelijke verbeterpunten naar voren die direct zijn verwerkt in het prototype.
 
-(images)
+De eerste test wees uit dat gebruikers behoefte hadden aan meer contextuele informatie op de detailpagina. Als iteratie is een kaart toegevoegd via Leaflet, zodat de ligging van een locatie direct zichtbaar is.
+
+De tweede test, uitgevoerd met een screenreadergebruiker, toonde aan dat de onboarding niet volledig toetsenbordtoegankelijk was. De profielkaarten waren alleen met de muis te bedienen. Dit is opgelost door de structuur om te bouwen naar een <form> met <fieldset> en echte checkboxes, waardoor Tab en Enter correct werken. Daarnaast zijn ARIA-attributen toegevoegd aan het profielmenu en zijn overbodige tab-stops in de kaart verwijderd.
+
+Tot slot is het kleurcontrast verbeterd op basis van feedback uit beide tests, met name in dark mode. Hiermee voldoet het prototype beter aan de WCAG AA-richtlijnen.
+
+
+### Verbetering na testplan
+Op basis van de testresultaten zijn de volgende onderdelen toegevoegd of verbeterd:
+
+Kaart op de detailpagina
+Gebruikers misten visuele context bij een locatie. Er is een interactieve kaart toegevoegd via Leaflet, die de exacte ligging van de locatie toont op basis van de coördinaten uit de dataset.
+
+Gekozen filters zichtbaar
+Na het selecteren van categorieën was het onduidelijk welke filters actief waren. Er is een component toegevoegd (ChosenCateg) dat de actieve filters als iconen toont, zodat de gebruiker altijd ziet waar op gefilterd wordt.
+
+Onboarding toetsenbordtoegankelijk
+De profielkaarten waren alleen met de muis te bedienen. De structuur is omgebouwd naar een <form> met <fieldset> en checkboxes, waardoor de hele onboarding nu ook met Tab en Enter te doorlopen is.
+
+Dark mode op de detailpagina
+De detailpagina ondersteunt nu volledig dark mode, inclusief de toegankelijkheidsblokken en de kaart.
+
+Contrast verbeterd
+Kleurcontrast is aangepast op meerdere plekken — de profielkaarten, de badges en de detailpagina — om beter te voldoen aan de WCAG AA-richtlijn.
+
+ARIA en screenreader-verbeteringen
+Knoppen hebben duidelijke labels gekregen (aria-label, aria-expanded, role="dialog"), en overbodige tab-stops in de Leaflet-kaart zijn verwijderd zodat een screenreader er niet onnodig doorheen tabt.
 
 ---
 
@@ -300,25 +332,92 @@ invullen luna
 
 ### Technische keuzes
 
-invullen allemaal
+Astro als framework
+Het project is gebouwd met Astro. Astro is een statische sitegenerator waarbij pagina's standaard zonder JavaScript worden geleverd. Dat is een bewuste keuze: de pagina laadt snel en is goed te lezen door screenreaders, omdat de HTML volledig server-side wordt gegenereerd. JavaScript wordt alleen ingeladen waar het echt nodig is (de filters, de kaart, het profielmenu).
+
+GeoJSON als databron
+De locatiedata komt uit een open dataset van de Gemeente Amsterdam in GeoJSON-formaat. Dit formaat bevat zowel de locatiegegevens (naam, adres, toegankelijkheidskenmerken) als de coördinaten voor de kaart. We lezen dit direct in als JSON, zonder database of API.
+
+Leaflet voor de kaart
+Voor de interactieve kaart op zowel de overzichtspagina als de detailpagina is Leaflet gebruikt. Leaflet is een lichtgewicht open-source bibliotheek die goed werkt met GeoJSON-coördinaten. De kaartonderdelen zijn op tabindex="-1" gezet zodat een screenreader er niet onnodig doorheen tabt.
+
+Amsterdam Design System
+Voor kleuren, typografie en spacing worden de CSS-variabelen van het Amsterdam Design System gebruikt (bijv. --ams-color-green, --ams-font-size-body-small). Dit zorgt voor consistentie met de huisstijl van de Gemeente Amsterdam.
 
 ### Codestructuur
 
-invullen allemaal
+
+De filterlogica zit bewust in losse .js-bestanden buiten de componenten, zodat dezelfde logica zowel server-side (bij het bouwen van de pagina) als client-side (bij het filteren in de browser) gebruikt kan worden.
 
 (images code snippets)
 
 ### Interessante / complexe onderdelen
 
-invullen allemaal
+Toegankelijkheidscore berekenen
 
-(images code snippets)
+De grootste uitdaging was het herberekenen van de toegankelijkheidsscore op het moment dat een gebruiker een filter aan- of uitzet. De score is niet één getal uit de data, maar wordt elke keer opnieuw berekend op basis van de geselecteerde categorieën. We moesten de tel-logica (countFilter) zo schrijven dat die zowel server-side werkt (bij het laden van de pagina) als client-side (bij het filteren in de browser), zonder de berekening te dupliceren.
+
+Sorteren op relevantie
+Wanneer meerdere filters tegelijk actief zijn, moeten locaties gesorteerd worden op hoe goed ze scoren op álle geselecteerde categorieën samen. Dit was lastig omdat een locatie op de ene categorie goed kan scoren en op de andere slecht. De oplossing was om per categorie een percentage (Ja / totaal) te berekenen en die bij elkaar op te tellen, zodat locaties die breed toegankelijk zijn hoger komen te staan.
+
+Keyboard-toegankelijkheid bij de profielkaarten
+De profielkaarten zagen er visueel uit als klikbare tegels, maar werkten technisch niet als formulierelementen. Een screenreadergebruiker kon ze niet selecteren via Tab of Enter. De uitdaging was om de visuele vormgeving te behouden terwijl de onderliggende structuur werd omgebouwd naar een echte <form> met <fieldset> en checkboxes binnen <label>-elementen.
+
+Leaflet en screenreaders
+De Leaflet-kaart genereerde automatisch interactieve elementen (markers, zoomknoppen) die allemaal via Tab bereikbaar waren. Voor een screenreadergebruiker betekende dit dat er tientallen onnodige tab-stops in de kaart zaten. Dit is opgelost door alle Leaflet-elementen op tabindex="-1" te zetten, zodat de kaart wel zichtbaar is maar niet de toetsenbordfocus verstoort.
 
 ---
 
 ## 8. Bronnen
 
-- Briefing Gemeente Amsterdam — Toegankelijke Routeplanner
-- [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
-- [Huisstijl Gemeente Amsterdam](https://www.amsterdam.nl/stijlweb/)
-- Aanvullende bronnen nog te melden
+Gemeente Amsterdam. (z.d.). *Briefing: Toegankelijke Routeplanner* [Opdrachtbriefing].
+
+Gemeente Amsterdam. (z.d.). *Huisstijl Gemeente Amsterdam*. Geraadpleegd op juni 2026, van https://www.amsterdam.nl/stijlweb/
+
+Gemeente Amsterdam. (z.d.). *Dataset: Toegankelijke locaties Amsterdam* [GeoJSON-bestand]. Geraadpleegd via open data portaal Gemeente Amsterdam.
+
+Anthropic. (2024). *Claude* (versie 3) [AI-assistent]. Gebruikt als hulpmiddel bij het schrijven van de sorteerfunctie (`LocationCard.astro`), de filterfunctie (`filtering.js`) en de Leaflet-kaartintegratie (`Map.astro`).
+
+Astro. (z.d.). *Environment variables — Default environment variables*. Geraadpleegd op juni 2026, van https://docs.astro.build/en/guides/environment-variables/#default-environment-variables
+
+Astro. (z.d.). *Styling — Global styles*. Geraadpleegd op juni 2026, van https://docs.astro.build/en/guides/styling/#global-styles
+
+ErzenXz. (z.d.). *Toggle switch component*. UIverse. Geraadpleegd op juni 2026, van https://uiverse.io/ErzenXz/horrible-rattlesnake-14
+
+Leaflet. (z.d.). *Quick start guide*. Geraadpleegd op juni 2026, van https://leafletjs.com/examples/quick-start/
+
+Leaflet. (z.d.). *API reference — TileLayer*. Geraadpleegd op juni 2026, van https://leafletjs.com/reference.html#tilelayer
+
+Leaflet. (z.d.). *API reference — DivIcon*. Geraadpleegd op juni 2026, van https://leafletjs.com/reference.html#divicon
+
+Leaflet. (z.d.). *API reference — Map: invalidateSize*. Geraadpleegd op juni 2026, van https://leafletjs.com/reference.html#map-invalidatesize
+
+Leaflet. (z.d.). *API reference — Marker*. Geraadpleegd op juni 2026, van https://leafletjs.com/reference.html#marker
+
+MDN Web Docs. (z.d.). *CSS: clamp()*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/CSS/clamp
+
+MDN Web Docs. (z.d.). *EventTarget: dispatchEvent()*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/dispatchEvent
+
+MDN Web Docs. (z.d.). *Fetch API: Using Fetch*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
+MDN Web Docs. (z.d.). *Geolocation API*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+
+MDN Web Docs. (z.d.). *Geolocation API: Using the Geolocation API*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API/Using_the_Geolocation_API
+
+MDN Web Docs. (z.d.). *GeolocationPositionError: code*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/GeolocationPositionError/code
+
+MDN Web Docs. (z.d.). *HTML element: \<mark\>*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/mark
+
+MDN Web Docs. (z.d.). *Navigator: share()*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share
+
+MDN Web Docs. (z.d.). *String: replace()*. Geraadpleegd op juni 2026, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace
+
+Nominatim. (z.d.). *API documentation: Search*. Geraadpleegd op juni 2026, van https://nominatim.org/release-docs/latest/api/Search/
+
+PDOK. (z.d.). *PDOK Locatieserver — Suggest endpoint*. Geraadpleegd op juni 2026, van https://www.pdok.nl/restful-api/-/article/pdok-locatieserver-1#operation/suggest
+
+W3C. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*. Geraadpleegd op juni 2026, van https://www.w3.org/TR/WCAG21/
+
+W3C Web Accessibility Initiative. (z.d.). *Forms — Labeling controls (sr-only patroon)*. Geraadpleegd op juni 2026, van https://www.w3.org/WAI/tutorials/forms/labels/
+
+W3Schools. (z.d.). *HTML geolocation API*. Geraadpleegd op juni 2026, van https://www.w3schools.com/html/html5_geolocation.asp

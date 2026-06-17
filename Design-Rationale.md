@@ -116,13 +116,25 @@ We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleur
 
 
 ### Concept 4
+bij concept 4 is het prototype verder afgewerkt en zijn alle losse onderdelen samengekomen tot één werkend geheel. Dit is het final design van TAVI.
 
-Bij concept 4 zijn we aan de slag gegaan met het maken van de rest van de pagina. Bijvoorbeeld punten dat we hebben verbeterd. Meer reonsiveness gedaaan (halve layout van de dekstop versie) Profiel hebben we beter uitgewerkt. Als je bij de onboarding kiest voor rolstoel gebruiker dan slaat hij op wanneer je door gaat naar de volgende pagina. Dan word je keuze opgeslagen. In je profiel kan je je beperking aanpassen. 
-Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
+Onboarding met profielopslag
+De onboarding is volledig uitgewerkt. De gebruiker vult een naam in en kiest één of meerdere beperkingen uit zes profielkaarten: Rolstoel, Slecht ter been, Slechtziend, Slechthorend, Hidden disability en Prikkels. Deze keuze wordt opgeslagen in de local storage van de browser, zodat de gebruiker bij een volgend bezoek direct herkend wordt. De geselecteerde profielen zijn zichtbaar als gekleurde badges bovenaan de hoofdpagina onder "Jouw gekozen filters".
 
-### Nieuwe features in concept 4
+Hoofdpagina: split-screen met zoekfunctie
+De hoofdpagina toont een split-screen met links de locatielijst en rechts een interactieve kaart. Bovenaan staat een zoekbalk waarmee de gebruiker kan zoeken op naam of adres. Zoekresultaten worden direct gefilterd in de lijst, en de overeenkomende letters in de naam worden rood gemarkeerd. Op de kaart verschijnt een pin op de gevonden locatie, met een popup met naam, adres en een "Bekijk locatie"-link naar de detailpagina.
 
-Hier vullen we dingen in zoals de profiel van sela. en de rest wat we aan het doen is 
+Categorie- en subcategoriefilter
+Naast het toegankelijkheidsprofiel kan de gebruiker ook filteren op categorie (zoals "Parkeergarages") en subcategorie. Beide dropdowns zijn gekoppeld aan de lijst en de kaart.
+
+Detailpagina
+De detailpagina toont alle informatie over een locatie. Bovenaan staan de toegankelijkheidsbadges, een belknop met telefoonnummer en een deelknop. Daaronder is de toegankelijkheidsinformatie opgedeeld in drie secties: Beschikbaar (groen), Niet beschikbaar (rood) en Informatie onbekend (grijs). Elke voorziening heeft een bijpassend icoon. Rechts van de informatie staat een kaart die de exacte locatie toont. Onderaan de pagina is een printknop toegevoegd.
+
+Profielmenu en weergavemodi
+Via de "Hi, [naam]"-knop rechtsboven opent een slide-over paneel. Hierin kan de gebruiker zijn profiel aanpassen zonder de pagina te verlaten. Daarnaast zijn hier twee weergavemodi te vinden: Dark mode (donkere achtergrond) en Hoog contrast (geel-zwart), beide volledig doorgevoerd in de hele applicatie inclusief de detailpagina en het profielmenu. En de labout versie van desktop en mobile
+
+
+
 
 ---
 
@@ -351,7 +363,7 @@ De filterlogica zit bewust in losse .js-bestanden buiten de componenten, zodat d
 
 (images code snippets)
 
-### Interessante / complexe onderdelen
+### Technische uitdagingen
 
 Toegankelijkheidscore berekenen
 

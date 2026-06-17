@@ -1,10 +1,10 @@
 # Design Rationale
 <img width="200" height="auto" alt="gemeente-tavi" src="https://github.com/user-attachments/assets/75140c9f-a65b-48c1-8bc5-44b2f95af7a0" />
 
-**Team:** Sela, Luna Jay, Louise en Xavannah
-**Opdrachtgever:** Gemeente Amsterdam
-**Coach:** Victor
-**Datum:** 18 mei t/m 19 juni 2026
+**Team:** Sela, Luna Jay, Louise en Xavannah <br>
+**Opdrachtgever:** Gemeente Amsterdam <br>
+**Coach:** Victor <br>
+**Datum:** 18 mei t/m 19 juni 2026 
 
 ---
 

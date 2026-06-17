@@ -3,7 +3,7 @@
 
 **Team:** Sela, Luna Jay, Louise en Xavannah <br>
 **Opdrachtgever:** Gemeente Amsterdam <br>
-**Coach:** Victor <br>
+**Coach:** Victor Zumolle <br>
 **Datum:** 18 mei t/m 19 juni 2026 
 
 ---

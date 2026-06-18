@@ -115,26 +115,40 @@ We hebben veel nieuwe features toegevoegd. De icoontjes zijn toegevoegd in kleur
 ![3e-onbekende-informatie-feature](https://github.com/user-attachments/assets/e435f269-8fd1-400d-bcb8-3a91da691aeb)
 
 
-### Concept 4
+### Concept 4 Final design
 bij concept 4 is het prototype verder afgewerkt en zijn alle losse onderdelen samengekomen tot één werkend geheel. Dit is het final design van TAVI.
 
 Onboarding met profielopslag
 De onboarding is volledig uitgewerkt. De gebruiker vult een naam in en kiest één of meerdere beperkingen uit zes profielkaarten: Rolstoel, Slecht ter been, Slechtziend, Slechthorend, Hidden disability en Prikkels. Deze keuze wordt opgeslagen in de local storage van de browser, zodat de gebruiker bij een volgend bezoek direct herkend wordt. De geselecteerde profielen zijn zichtbaar als gekleurde badges bovenaan de hoofdpagina onder "Jouw gekozen filters".
+<img width="1703" height="848" alt="onboarding" src="https://github.com/user-attachments/assets/10cbb381-0f97-447e-858b-db39892859d1" />
 
 Hoofdpagina: split-screen met zoekfunctie
 De hoofdpagina toont een split-screen met links de locatielijst en rechts een interactieve kaart. Bovenaan staat een zoekbalk waarmee de gebruiker kan zoeken op naam of adres. Zoekresultaten worden direct gefilterd in de lijst, en de overeenkomende letters in de naam worden rood gemarkeerd. Op de kaart verschijnt een pin op de gevonden locatie, met een popup met naam, adres en een "Bekijk locatie"-link naar de detailpagina.
+<img width="1703" height="848" alt="homepage" src="https://github.com/user-attachments/assets/7a8e7d1a-368e-4964-a0f5-8163b19f6616" />
 
 Categorie- en subcategoriefilter
 Naast het toegankelijkheidsprofiel kan de gebruiker ook filteren op categorie (zoals "Parkeergarages") en subcategorie. Beide dropdowns zijn gekoppeld aan de lijst en de kaart.
 
 Detailpagina
 De detailpagina toont alle informatie over een locatie. Bovenaan staan de toegankelijkheidsbadges, een belknop met telefoonnummer en een deelknop. Daaronder is de toegankelijkheidsinformatie opgedeeld in drie secties: Beschikbaar (groen), Niet beschikbaar (rood) en Informatie onbekend (grijs). Elke voorziening heeft een bijpassend icoon. Rechts van de informatie staat een kaart die de exacte locatie toont. Onderaan de pagina is een printknop toegevoegd.
+<img width="1703" height="848" alt="detailpagina" src="https://github.com/user-attachments/assets/f8e99c31-879a-4811-876a-413a8c2dac7d" />
 
 Profielmenu en weergavemodi
 Via de "Hi, [naam]"-knop rechtsboven opent een slide-over paneel. Hierin kan de gebruiker zijn profiel aanpassen zonder de pagina te verlaten. Daarnaast zijn hier twee weergavemodi te vinden: Dark mode (donkere achtergrond) en Hoog contrast (geel-zwart), beide volledig doorgevoerd in de hele applicatie inclusief de detailpagina en het profielmenu. En de labout versie van desktop en mobile
+<img width="1728" height="1117" alt="profiel menu" src="https://github.com/user-attachments/assets/dad51215-c3ea-472b-a0fd-de54ebb1f368" />
 
 
+Zoekfunctie met highlighting
+Bij het zoeken op "apotheek" worden de overeenkomende letters direct rood gemarkeerd in zowel de titel als de naam van de locatiekaarten.
+<img width="1703" height="848" alt="zoekfunctie-highlight" src="https://github.com/user-attachments/assets/85b24ad0-5c13-498b-8730-3321e09dfa43" />
 
+
+Responsive / mobiel 
+Op mobiel wordt de split-screen vervangen door een Lijst/Map-toggle, zodat de gebruiker kan schakelen tussen de twee weergaven binnen de beperkte schermbreedte.
+<img width="370" height="793" alt="detailpage-mobile" src="https://github.com/user-attachments/assets/4fa26435-df7a-4bde-b449-2411f836fcd1" />
+<img width="370" height="793" alt="homepage-mobile" src="https://github.com/user-attachments/assets/c914c904-9180-406a-abb5-0cb69e47d61f" />
+<img width="370" height="793" alt="onboarding-mobiel" src="https://github.com/user-attachments/assets/24f51b3c-2021-4bd7-b1ab-522419b00809" />
+<img width="370" height="793" alt="side-profile-mobile" src="https://github.com/user-attachments/assets/1efb756a-5fdf-48f1-9002-0b96b7b0dd50" />
 
 ---
 
@@ -258,6 +272,9 @@ TAVI maakt gebruik van het huisstijlpalet van Gemeente Amsterdam, met rood (#E00
 Voor de toegankelijkheidsprofielen worden functionele accentkleuren gebruikt om onderscheid te maken: groen voor "Rolstoel", blauw voor "Hidden disability", oranje/goud voor "Slechthorend", en roze voor "Slechtziend". Dit zorgt ervoor dat gebruikers hun profiel visueel snel kunnen herkennen, ook zonder de tekst te lezen.
 De applicatie ondersteunt drie weergavemodi: een standaard lichte modus (wit/rood), een donkere modus (zwart/donkerrood), en een hoog contrast modus met een geel-zwarte header. Dit geeft gebruikers met visuele beperkingen directe controle over het contrast, passend bij de doelgroep.
 Geselecteerde profielkaarten krijgen een licht gekleurde achtergrond (groen of blauw) in plaats van alleen een randverandering, zodat de selectie duidelijk zichtbaar is voor gebruikers met een slechtere kleurdiscriminatie.
+<img width="370" height="793" alt="contras-mobile" src="https://github.com/user-attachments/assets/2988b54f-51c4-4aa9-93c1-05c3ac0afe14" />
+<img width="370" height="793" alt="darkmode-mobile" src="https://github.com/user-attachments/assets/d66fd06c-9869-49b8-ae7e-ce6726444b2b" />
+<img width="346" height="285" alt="kleuren-beperkingenen" src="https://github.com/user-attachments/assets/a06fbd75-188e-47e5-b044-432d2afbc2a5" />
 
 
 ### Navigatiestructuur
@@ -266,18 +283,26 @@ TAVI hanteert een lineaire onboarding gevolgd door een split-screen hoofdscherm.
 Het hoofdscherm bestaat uit een lijstweergave links en een kaart rechts. Beide zijn gekoppeld: een klik op een locatie in de lijst toont een pin op de kaart, en omgekeerd. Zo kunnen gebruikers afhankelijk van hun voorkeur de informatie ruimtelijk of lijstvorm verkennen.
 De filterstructuur is gelaagd: het gekozen toegankelijkheidsprofiel werkt als een persistente basisfilter (zichtbaar bovenaan de lijst), terwijl categorie en subcategorie als secundaire filters dienen. Dit maakt duidelijk dat locaties altijd worden gefilterd op jouw situatie.
 Vanuit de lijst navigeer je naar een detailpagina per locatie, met een duidelijke "Terug"-knop. Op de detailpagina zijn beschikbare en niet-beschikbare voorzieningen visueel gescheiden in groen (beschikbaar) en rood (niet beschikbaar).
+<img width="1703" height="848" alt="homepage" src="https://github.com/user-attachments/assets/7a8e7d1a-368e-4964-a0f5-8163b19f6616" />
+<img width="370" height="793" alt="detailpage-mobile" src="https://github.com/user-attachments/assets/8f13d04f-ac22-4231-a5e1-4fe7f1a0dd23" />
 
 ### Componenten
 
 Profielkaarten (onboarding): De zes toegankelijkheidsprofielen worden weergegeven als klikbare kaarten in een 2×3 grid. Meerdere profielen zijn tegelijkertijd selecteerbaar, wat inspeelt op de realiteit dat gebruikers meerdere beperkingen kunnen hebben. Selectie wordt aangegeven via achtergrondkleur én een kleurverandering van het icoon.
+<img width="346" height="285" alt="kleuren-beperkingenen" src="https://github.com/user-attachments/assets/a06fbd75-188e-47e5-b044-432d2afbc2a5" />
 
 Toegankelijkheidstags: Op de locatiekaarten in de lijst worden toegankelijkheidskenmerken getoond als gekleurde pill-badges (bijv. "Rolstoel", "Slechtziend"). Elke tag heeft een eigen kleur die consistent terugkomt door de hele applicatie.
+<img width="271" height="55" alt="toegankelijkheids-tag" src="https://github.com/user-attachments/assets/bef0c9a6-0bc5-4255-a496-b249cff83d57" />
+
 
 Zoekbalk: De zoekbalk staat prominent bovenaan, in de rode header, waardoor het de primaire actie is na het laden van het hoofdscherm. De balk ondersteunt zowel gebouwnamen als adressen.
+<img width="365" height="118" alt="zoekbalk-component" src="https://github.com/user-attachments/assets/cc567adb-6086-49a5-864e-80ef72e8e92a" />
 
 Profielslide-over: Via de "Hi, [naam]"-knop rechtsboven opent een slide-over paneel waarmee de gebruiker zijn profiel snel kan aanpassen of van weergavemodus wisselen (licht/donker/hoog contrast) — zonder de huidige zoekcontext te verlaten.
+<img width="1728" height="1117" alt="profiel menu" src="https://github.com/user-attachments/assets/dad51215-c3ea-472b-a0fd-de54ebb1f368" />
 
 Locatiedetailpagina: Voorzieningenblokken op de detailpagina zijn opgesplitst in "Beschikbaar" (groene achtergrond) en "Niet beschikbaar" (rode achtergrond), met iconen per voorziening. Dit maakt de pagina snel scanbaar, ook voor gebruikers die moeite hebben met lange teksten.
+<img width="312" height="515" alt="informatie-bekend" src="https://github.com/user-attachments/assets/140fcd9f-ca2c-4b2b-a8cb-4f4c70d16faf" />
 
 ---
 
@@ -292,8 +317,8 @@ Het doel van de gebruikerstests was om te verifiëren of TAVI bruikbaar en begri
 Er zijn twee afzonderlijke testronden uitgevoerd. De eerste ronde betrof een functionele test waarbij alle testcases handmatig werden doorlopen op desktop (Chrome), gericht op de technisch correcte werking van filters, navigatie en datapresentatie. De tweede ronde was een gebruikerstest met een screenreader, waarbij een testpersoon met visuele beperking de applicatie bediende via VoiceOver/NVDA. Bij beide ronden kreeg de testpersoon een taak zonder verdere uitleg, waarna observaties werden genoteerd zonder te sturen.
 
 ### Testpersonen
-
-Er hebben twee testpersonen deelgenomen. Barbara was de eerste testpersoon, zij testte de applicatie als reguliere gebruiker met muis op desktop. Berend was de tweede testpersoon, hij navigeerde met toetsenbord en screenreader vanuit een visuele beperking
+Er hebben drie testpersonen deelgenomen. Barbara was de eerste testpersoon, zij testte de applicatie als reguliere gebruiker met muis op desktop. Berend was de tweede testpersoon, hij navigeerde met toetsenbord en screenreader vanuit een visuele beperking. Nikée was de derde testpersoon en testte de applicatie vanuit het perspectief van iemand die slecht ter been is.
+<img width="639" height="233" alt="test-personen" src="https://github.com/user-attachments/assets/191d6198-fa86-4721-8b74-8799d7c6a4af" />
 
 ### Resultaten
 
@@ -322,6 +347,7 @@ Op basis van de testresultaten zijn de volgende onderdelen toegevoegd of verbete
 
 Kaart op de detailpagina
 Gebruikers misten visuele context bij een locatie. Er is een interactieve kaart toegevoegd via Leaflet, die de exacte ligging van de locatie toont op basis van de coördinaten uit de dataset.
+<img width="325" height="162" alt="pinnetje-met-detail" src="https://github.com/user-attachments/assets/c0dec2dd-1750-4e47-89bc-e3985565ff15" />
 
 Gekozen filters zichtbaar
 Na het selecteren van categorieën was het onduidelijk welke filters actief waren. Er is een component toegevoegd (ChosenCateg) dat de actieve filters als iconen toont, zodat de gebruiker altijd ziet waar op gefilterd wordt.
@@ -331,12 +357,16 @@ De profielkaarten waren alleen met de muis te bedienen. De structuur is omgebouw
 
 Dark mode op de detailpagina
 De detailpagina ondersteunt nu volledig dark mode, inclusief de toegankelijkheidsblokken en de kaart.
+<img width="370" height="793" alt="darkmode-mobile" src="https://github.com/user-attachments/assets/7e42fee9-6390-43e4-9b86-a61c3f243b41" />
 
 Contrast verbeterd
 Kleurcontrast is aangepast op meerdere plekken — de profielkaarten, de badges en de detailpagina — om beter te voldoen aan de WCAG AA-richtlijn.
+<img width="368" height="344" alt="wgac-contrast" src="https://github.com/user-attachments/assets/c7714db5-793d-47ff-b5e9-de1d19671937" />
+
 
 ARIA en screenreader-verbeteringen
 Knoppen hebben duidelijke labels gekregen (aria-label, aria-expanded, role="dialog"), en overbodige tab-stops in de Leaflet-kaart zijn verwijderd zodat een screenreader er niet onnodig doorheen tabt.
+<img width="490" height="125" alt="aria-labels" src="https://github.com/user-attachments/assets/4e874861-a820-41d8-b975-489af3f12893" />
 
 ---
 
@@ -357,8 +387,6 @@ Amsterdam Design System
 Voor kleuren, typografie en spacing worden de CSS-variabelen van het Amsterdam Design System gebruikt (bijv. --ams-color-green, --ams-font-size-body-small). Dit zorgt voor consistentie met de huisstijl van de Gemeente Amsterdam.
 
 ### Codestructuur
-
-
 De filterlogica zit bewust in losse .js-bestanden buiten de componenten, zodat dezelfde logica zowel server-side (bij het bouwen van de pagina) als client-side (bij het filteren in de browser) gebruikt kan worden.
 
 (images code snippets)

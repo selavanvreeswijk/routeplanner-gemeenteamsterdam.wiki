@@ -125,7 +125,8 @@ De hoofdpagina toont een split-screen met links de locatielijst en rechts een in
 <img width="1703" height="848" alt="homepage" src="https://github.com/user-attachments/assets/7a8e7d1a-368e-4964-a0f5-8163b19f6616" />
 
 Categorie- en subcategoriefilter
-Naast het toegankelijkheidsprofiel kan de gebruiker ook filteren op categorie (zoals "Parkeergarages") en subcategorie. Beide dropdowns zijn gekoppeld aan de lijst en de kaart.
+Naast het toegankelijkheidsprofiel kan de gebruiker ook filteren op categorie (zoals "Parkeergarages") en subcatecorie. Beide dropdowns zijn gekoppeld aan de lijst en de kaart.
+<img width="485" height="201" alt="categorien" src="https://github.com/user-attachments/assets/73768b67-2ecb-4582-9dcc-8636cda32b3d" />
 
 Detailpagina
 De detailpagina toont alle informatie over een locatie. Bovenaan staan de toegankelijkheidsbadges, een belknop met telefoonnummer en een deelknop. Daaronder is de toegankelijkheidsinformatie opgedeeld in drie secties: Beschikbaar (groen), Niet beschikbaar (rood) en Informatie onbekend (grijs). Elke voorziening heeft een bijpassend icoon. Rechts van de informatie staat een kaart die de exacte locatie toont. Onderaan de pagina is een printknop toegevoegd.
@@ -349,9 +350,13 @@ Gebruikers misten visuele context bij een locatie. Er is een interactieve kaart 
 
 Gekozen filters zichtbaar
 Na het selecteren van categorieën was het onduidelijk welke filters actief waren. Er is een component toegevoegd (ChosenCateg) dat de actieve filters als iconen toont, zodat de gebruiker altijd ziet waar op gefilterd wordt.
+<img width="370" height="793" alt="contras-mobile" src="https://github.com/user-attachments/assets/1372ee26-d451-48de-a7f0-a413511e8c97" />
+
 
 Onboarding toetsenbordtoegankelijk
 De profielkaarten waren alleen met de muis te bedienen. De structuur is omgebouwd naar een <form> met <fieldset> en checkboxes, waardoor de hele onboarding nu ook met Tab en Enter te doorlopen is.
+https://github.com/user-attachments/assets/88382693-532c-4f3d-b4f5-1898fe2871e6
+
 
 Dark mode op de detailpagina
 De detailpagina ondersteunt nu volledig dark mode, inclusief de toegankelijkheidsblokken en de kaart.

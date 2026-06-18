@@ -55,8 +55,6 @@ Ontwikkel een online platform waarop mensen met een fysieke beperking kunnen zie
 - Toegankelijkheid verschilt per persoon (visueel, lichamelijk, etc.)
 - Informatie over toegankelijkheid is onvolledig en moeilijk te vinden
 
-![Probleemanalyse](images/probleemanalyse.png)
-
 ---
 
 ## 3. Oplossing

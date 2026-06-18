@@ -423,7 +423,9 @@ Voor kleuren, typografie en spacing worden de CSS-variabelen van het Amsterdam D
 
 De filterlogica zit bewust in losse .js-bestanden buiten de componenten, zodat dezelfde logica zowel server-side (bij het bouwen van de pagina) als client-side (bij het filteren in de browser) gebruikt kan worden.
 
-*(code snippets / afbeeldingen van implementatie hier toevoegen)*
+<img width="300" alt="Importeren van filtering.js" src="https://github.com/user-attachments/assets/550bddd3-22b7-44b0-ad73-6314339abac5" /> 
+<img width="300" alt="gebruik-filterjs" src="https://github.com/user-attachments/assets/ee905d10-c97e-4844-80e8-ab0d9be27f74" />
+*Zoals te zien wordt hier de filtering.js geïmporteerd waardoor de data overal te gebruiken is in de code*
 
 ### Technische uitdagingen
 
